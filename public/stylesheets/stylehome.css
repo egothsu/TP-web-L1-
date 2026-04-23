@@ -1,0 +1,195 @@
+/* ===== RESET & BASE ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #01353c, #014447);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.main_title {
+    color: white;
+    font-size: 1.2rem;
+    white-space: nowrap;
+}
+
+.barre_navigation {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.lien {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    font-family: inherit;
+}
+
+.rejoindre  { background-color: rgba(0, 255, 255, 0.5); }
+.créer      { background-color: rgba(0, 255, 255, 0.5); }
+.home       { background-color: rgba(0, 255, 255, 0.5); }
+
+/* ===== MAIN ===== */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: rgba(0, 0, 0, 0.4);
+    text-align: center;
+    padding: 12px;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+/* ===== CONTAINER QUIZ ===== */
+.container {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+.h1quizz {
+    color: #00ffff;
+    font-size: 1.8rem;
+    margin-bottom: 1.2rem;
+    text-shadow: 0 0 6px rgba(0, 255, 255, 0.5);
+}
+
+#question {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+#Choix button {
+    display: block;
+    margin: 0.5rem 0;
+    padding: 0.75rem;
+    width: 100%;
+    background: rgba(0, 255, 255, 0.08);
+    border: 2px solid #00ffff;
+    color: #ffffff;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#Choix button:hover {
+    background-color: #00ffff;
+    color: #000;
+    transform: scale(1.03);
+}
+
+#suivant, #redémarrer {
+    margin-top: 1rem;
+    padding: 0.6rem 1.2rem;
+    background-color: #00ffff;
+    color: #000;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+#suivant:hover, #redémarrer:hover {
+    background-color: #00e6e6;
+    transform: scale(1.05);
+}
+
+#resultat {
+    font-size: 1.3rem;
+    margin-top: 1rem;
+    color: #00ffcc;
+    text-shadow: 0 0 10px #00ffcc;
+}
+
+#temps {
+    margin-top: 1rem;
+    font-weight: bold;
+    color: #00ffff;
+}
+
+.caché { display: none; }
+
+/* ===== SEPARATEUR ===== */
+.bordure {
+    border: none;
+    height: 2px;
+    background: #080600;
+    margin: 10px 0;
+    width: 100%;
+}
+
+/* ===== Petit ajout pour le Créer ==== */
+.questionBloc {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+}
+
+.btnPlus, .btnMoins {
+    margin-top: 5px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btnPlus {
+    background-color: #00ffff;
+    color: black;
+}
+
+.btnMoins {
+    background-color: red;
+    color: white;
+}
